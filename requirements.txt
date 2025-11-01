@@ -1,4 +1,2 @@
 streamlit
 networkx
-streamlit-pydot
-pydot
